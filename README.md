@@ -1,16 +1,13 @@
-# React + Vite
+# PageTree — Database B+ Tree Index & Page Split Studio (`js-bplus-tree-page-inspector`)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive **Database B+ Tree Index Engine, Page Split Visualizer, and Leaf Sibling Range-Scan Studio** built with **React, JavaScript, and Tailwind CSS**.
 
-Currently, two official plugins are available:
+## Core Engineering Features
+- **Dynamic Order ($M = 3, 4, 5$) B+ Tree Engine (`src/engine/bplusTree.js`):** Demonstrates internal separator key promotion, leaf page splits, and horizontal `nextLeafId` sibling links.
+- **Root-to-Leaf Lookup & Range-Scan Tracer:** Highlights exact page hops (`INT-01 -> LEAF-03`) for point queries and sequential leaf-chain scans for `BETWEEN low AND high` queries.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Running Locally
+```bash
+npm install
+npm run dev
+```
